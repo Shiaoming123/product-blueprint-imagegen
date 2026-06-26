@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Blueprint ImageGen"
+  short_description: "Turn product plans into coherent visual prompt packs"
+  default_prompt: "Use $product-blueprint-imagegen to turn this product idea into a coherent visual blueprint prompt pack."
