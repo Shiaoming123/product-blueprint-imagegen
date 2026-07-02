@@ -13,6 +13,9 @@ The Product Canon is the single source of truth for the visual pack. Build it be
   - `E#` for events.
   - `I#` for integrations.
   - `A#` for admin capabilities.
+  - `C#` for code entrypoints in existing-codebase mode.
+  - `F#` for traced implementation flows in existing-codebase mode.
+  - `B#` for runtime or data boundaries in existing-codebase mode.
 - Reuse exact IDs and labels in every prompt.
 - Do not invent missing architecture or data details. Use explicit assumptions when needed.
 - Keep canonical labels short enough to render in images.
@@ -70,6 +73,23 @@ architecture:
   integrations:
   deployment:
   observability:
+codebase:
+  repo_root:
+  scope:
+  entrypoints:
+    - id:
+      label:
+      evidence:
+  core_flows:
+    - id:
+      label:
+      path:
+      evidence:
+  boundaries:
+    - id:
+      label:
+      type:
+      evidence:
 admin:
   capabilities:
     - id:
@@ -97,6 +117,7 @@ constraints:
 - Admin capabilities map to roles and audit requirements.
 - Metrics map to events or data sources.
 - Visual language does not contradict target audience or product type.
+- Existing-codebase mode diagrams cite code evidence for entrypoints, flows, modules, data boundaries, and deployment claims.
 - Security, privacy, and operational claims are either user-provided or marked as assumptions.
 
 ## Example Canon Fragment

@@ -6,6 +6,7 @@ Route to the smallest useful set of specialist skills. The orchestrator owns the
 
 | Domain | Preferred skills | Use for |
 | --- | --- | --- |
+| Existing codebase architecture | CodeGraph tools when available, targeted source inspection fallback | Tracing implemented entrypoints, callers/callees, services, data flows, jobs, and config before drawing architecture visuals. |
 | Product/UI brief | `product-design:get-context` | Clarifying product surface, visual source, and interactivity expectations. |
 | UX research | `product-design:research` | Current user pain, workflow friction, onboarding issues, support complaints. |
 | UX audit | `product-design:audit` | Evidence-based review of an existing flow, screenshots, or journey. |
@@ -26,6 +27,7 @@ Route to the smallest useful set of specialist skills. The orchestrator owns the
 ## Routing Rules
 
 - Product Design `get-context` is the first stop for product UI/prototype work with missing brief details.
+- For existing codebases, inspect code evidence before Product Canon finalization. Prefer CodeGraph for symbol search, context, trace, callers/callees, and impact; use targeted file reads only when CodeGraph is unavailable or insufficient.
 - Data Analytics skills require real or provided data for evidence-backed claims. If data is missing, mark KPI/data sections as assumptions.
 - Use Vercel skills only when the stack is Next.js/Vercel or the user asks for Vercel-compatible deployment.
 - Use `security-threat-model` only when the user asks for threats, abuse paths, security architecture, or AppSec review.

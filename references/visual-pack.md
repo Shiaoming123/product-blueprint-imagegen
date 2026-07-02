@@ -2,6 +2,8 @@
 
 Use a visual pack when the product concept spans product strategy, UX, data, architecture, admin operations, and implementation. Each image should explain one decision surface and connect to the others through shared canon IDs.
 
+For completed projects, load `existing-codebase-architecture.md` and use the existing-codebase pack when visuals must reflect real implemented code paths.
+
 ## Default Visuals
 
 1. **Product overview and value loop**
@@ -88,6 +90,7 @@ Avoid: extra features, fake metrics, unreadable small text, decorative clutter, 
   - Solid arrow: direct user action or synchronous request.
   - Dashed arrow: async event, queue, or background job.
   - Dotted arrow: analytics, telemetry, or monitoring.
+- In existing-codebase mode, add compact evidence tags such as `C1`, `F2`, or `B3` instead of long file paths inside the image.
 - Use stable colors for modules and keep them identical across visuals.
 - If a visual needs many labels, split it into two visuals rather than shrinking text.
 
